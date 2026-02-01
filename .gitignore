@@ -1,0 +1,28 @@
+# Compiled class fileg
+*.classg
+g
+# Log fileg
+*.logg
+g
+# BlueJ filesg
+*.ctxtg
+g
+# Mobile Tools for Java (J2ME)g
+.mtj.tmp/g
+g
+# Package Files #g
+*.warg
+*.narg
+*.earg
+*.zipg
+*.tar.gzg
+*.rarg
+g
+# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xmlg
+hs_err_pid*g
+replay_pid*g
+/target/
+/bin/
+.settings/
+.metadata/
+/test-output/
